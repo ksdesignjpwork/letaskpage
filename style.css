@@ -336,6 +336,37 @@ ul, ol {
   text-decoration: none;
 }
 
+/* ── notice (index only) ─────────────────────────────── */
+
+.notice {
+  margin-bottom: clamp(40px, 7vw, 60px);
+}
+.notice-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--brand-green);
+  border-radius: 16px;
+  padding: clamp(18px, 4vw, 26px) clamp(18px, 4vw, 28px);
+}
+.notice-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand-green-deep);
+  background: var(--brand-green-soft);
+  border-radius: 999px;
+  padding: 3px 12px;
+  margin-bottom: 10px;
+}
+.notice-card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+.notice-card p {
+  margin: 0;
+  font-size: 14.5px;
+}
+
 /* ── feature sections (index only) ───────────────────── */
 
 .section-block {
@@ -369,6 +400,10 @@ ul, ol {
   color: #fff;
   box-shadow: 0 24px 56px -24px rgba(158, 18, 92, 0.55);
   margin-bottom: clamp(44px, 7vw, 64px);
+}
+.section-block + .plus-promo {
+  margin-top: clamp(44px, 7vw, 64px);
+  margin-bottom: 0;
 }
 .plus-promo-head {
   text-align: center;
@@ -436,6 +471,9 @@ ul, ol {
   .price-value {
     font-size: 23px;
   }
+}
+.price-card.soon {
+  flex: 0 1 320px;
 }
 .price-card.best {
   background: rgba(255, 255, 255, 0.22);
@@ -649,13 +687,17 @@ footer .disclaimer {
   animation-delay: 0.85s;
 }
 
-.plus-promo {
+.notice-card {
   animation: fadeInDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: 0.55s;
 }
 .section-block {
   animation: fadeInDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-  animation-delay: 0.62s;
+  animation-delay: 0.6s;
+}
+.plus-promo {
+  animation: fadeInDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 0.65s;
 }
 main > section:last-of-type,
 footer {
