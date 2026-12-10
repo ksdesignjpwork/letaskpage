@@ -342,9 +342,8 @@ ul, ol {
   margin-bottom: clamp(40px, 7vw, 60px);
 }
 .notice-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--brand-green);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(10, 161, 125, 0.35);
   border-radius: 16px;
   padding: clamp(18px, 4vw, 26px) clamp(18px, 4vw, 28px);
 }
@@ -365,6 +364,9 @@ ul, ol {
 .notice-card p {
   margin: 0;
   font-size: 14.5px;
+}
+.notice-card p + p {
+  margin-top: 8px;
 }
 
 /* ── feature sections (index only) ───────────────────── */
